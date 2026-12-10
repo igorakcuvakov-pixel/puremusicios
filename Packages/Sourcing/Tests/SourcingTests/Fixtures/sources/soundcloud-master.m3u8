@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-STREAM-INF:BANDWIDTH=104000,CODECS="mp4a.40.2"
+https://playback.media-streaming.soundcloud.cloud/FIXTURE/aac_96k/uuid/playlist.m3u8?expires=1796596540&Policy=FIXTURE&Signature=FIXTURE&Key-Pair-Id=FIXTURE
+#EXT-X-STREAM-INF:BANDWIDTH=168000,CODECS="mp4a.40.2"
+https://playback.media-streaming.soundcloud.cloud/FIXTURE/aac_160k/731782f0-a2aa-4a84-ae28-ec95d67b7d13/playlist.m3u8?expires=1796596540&Policy=FIXTURE&Signature=FIXTURE&Key-Pair-Id=FIXTURE

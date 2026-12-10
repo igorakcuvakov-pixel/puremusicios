@@ -1,0 +1,68 @@
+{
+ "id": 199428706,
+ "kind": "track",
+ "title": "One More Time",
+ "user": {
+  "username": "Daft Punk",
+  "avatar_url": "https://i1.sndcdn.com/avatars-000139637419-zpe8sj-large.jpg",
+  "permalink": "daft-punk-id"
+ },
+ "publisher_metadata": null,
+ "duration": 322606,
+ "full_duration": 322616,
+ "policy": "ALLOW",
+ "streamable": true,
+ "artwork_url": null,
+ "permalink_url": "https://soundcloud.com/daft-punk-id/daft-punk-one-more-time",
+ "track_authorization": "FIXTURE.track-authorization.jwt",
+ "media": {
+  "transcodings": [
+   {
+    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/0000bbbb-0000-0000-0000-000000000002/stream/hls",
+    "preset": "aac_160k",
+    "duration": 322606,
+    "snipped": false,
+    "format": {
+     "protocol": "ctr-encrypted-hls",
+     "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+    },
+    "quality": "sq"
+   },
+   {
+    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/0000bbbb-0000-0000-0000-000000000002/stream/hls",
+    "preset": "aac_160k",
+    "duration": 322606,
+    "snipped": false,
+    "format": {
+     "protocol": "cbc-encrypted-hls",
+     "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+    },
+    "quality": "sq"
+   },
+   {
+    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/0000bbbb-0000-0000-0000-000000000002/stream/hls",
+    "preset": "aac_160k",
+    "duration": 322606,
+    "snipped": false,
+    "format": {
+     "protocol": "hls",
+     "mime_type": "audio/mp4; codecs=\"mp4a.40.2\"; encryption=\"cbcs\""
+    },
+    "quality": "sq"
+   },
+   {
+    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/0000bbbb-0000-0000-0000-000000000002/stream/hls",
+    "preset": "abr_sq",
+    "duration": 322606,
+    "snipped": false,
+    "format": {
+     "protocol": "hls",
+     "mime_type": "audio/mpegurl"
+    },
+    "quality": "sq"
+   }
+  ]
+ },
+ "monetization_model": "NOT_APPLICABLE",
+ "genre": "DaftPunk"
+}

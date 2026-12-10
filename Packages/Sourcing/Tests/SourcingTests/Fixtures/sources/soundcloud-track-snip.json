@@ -1,0 +1,52 @@
+{
+ "id": 2366118086,
+ "kind": "track",
+ "title": "One More Time",
+ "user": {
+  "username": "Daft Punk",
+  "avatar_url": "https://i1.sndcdn.com/avatars-000212547066-q3gomi-large.jpg",
+  "permalink": "daftpunkofficialmusic"
+ },
+ "publisher_metadata": {
+  "id": 2366118086,
+  "artist": "Daft Punk",
+  "album_title": "Discovery",
+  "isrc": "GBDUW0000053",
+  "release_title": "One More Time"
+ },
+ "duration": 30000,
+ "full_duration": 320357,
+ "policy": "SNIP",
+ "streamable": true,
+ "artwork_url": "https://i1.sndcdn.com/artworks-sFq8morPTcqX-0-large.jpg",
+ "permalink_url": "https://soundcloud.com/daftpunkofficialmusic/one-more-time-2",
+ "track_authorization": "FIXTURE.track-authorization.jwt",
+ "media": {
+  "transcodings": [
+   {
+    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2366118086/559c7601-cce8-42c7-a040-2c97212c1eea/preview/hls",
+    "preset": "mp3_1_0",
+    "duration": 30000,
+    "snipped": true,
+    "format": {
+     "protocol": "hls",
+     "mime_type": "audio/mpeg"
+    },
+    "quality": "sq"
+   },
+   {
+    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2366118086/559c7601-cce8-42c7-a040-2c97212c1eea/preview/progressive",
+    "preset": "mp3_1_0",
+    "duration": 30000,
+    "snipped": true,
+    "format": {
+     "protocol": "progressive",
+     "mime_type": "audio/mpeg"
+    },
+    "quality": "sq"
+   }
+  ]
+ },
+ "monetization_model": "NOT_APPLICABLE",
+ "genre": "Electronic"
+}

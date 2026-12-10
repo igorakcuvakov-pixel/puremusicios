@@ -1,0 +1,9 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-TARGETDURATION:10
+#EXT-X-PLAYLIST-TYPE:VOD
+#EXT-X-KEY:METHOD=SAMPLE-AES,URI="skd://FIXTURE",KEYFORMAT="com.apple.streamingkeydelivery"
+#EXT-X-MAP:URI="https://playback.media-streaming.soundcloud.cloud/FIXTURE/aac_160k/731782f0-a2aa-4a84-ae28-ec95d67b7d13/init.mp4?expires=1796596540&Policy=FIXTURE&Signature=FIXTURE&Key-Pair-Id=FIXTURE"
+#EXTINF:10.0078,
+https://playback.media-streaming.soundcloud.cloud/FIXTURE/aac_160k/731782f0-a2aa-4a84-ae28-ec95d67b7d13/data000.m4s?expires=1796596540&Policy=FIXTURE&Signature=FIXTURE&Key-Pair-Id=FIXTURE
+#EXT-X-ENDLIST

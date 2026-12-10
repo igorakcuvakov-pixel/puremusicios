@@ -1,0 +1,174 @@
+name: Plastinka
+options:
+  bundleIdPrefix: local.plastinka
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+configFiles:
+  Debug: Config/Signing.local.xcconfig
+  Release: Config/Signing.local.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.2"
+    CURRENT_PROJECT_VERSION: "30"
+packages:
+  Core:
+    path: Packages/Core
+  Packer:
+    path: Packages/Packer
+  YouTubeKit:
+    url: https://github.com/alexeichhorn/YouTubeKit
+    exactVersion: 0.4.11
+  Sourcing:
+    path: Packages/Sourcing
+  Downloader:
+    path: Packages/Downloader
+  Library:
+    path: Packages/Library
+  Recognizer:
+    path: Packages/Recognizer
+  Player:
+    path: Packages/Player
+  Presentation:
+    path: Packages/Presentation
+  Settings:
+    path: Packages/Settings
+  Equalizer:
+    path: Packages/Equalizer
+  Analysis:
+    path: Packages/Analysis
+  Separation:
+    path: Packages/Separation
+  Mashup:
+    path: Packages/Mashup
+  LiveCover:
+    path: Packages/LiveCover
+  Repacker:
+    path: Packages/Repacker
+  Shazam:
+    path: Packages/Shazam
+targets:
+  Plastinka:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/opus251-10s.webm
+        buildPhase: resources
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/ref-opus251-10s.wav
+        buildPhase: resources
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/opus-mono-5s.webm
+        buildPhase: resources
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/ref-opus-mono-5s.wav
+        buildPhase: resources
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/opus-fd2.5-5s.webm
+        buildPhase: resources
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/ref-opus-fd2.5-5s.wav
+        buildPhase: resources
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/opus-fd10-5s.webm
+        buildPhase: resources
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/ref-opus-fd10-5s.wav
+        buildPhase: resources
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/opus-fd60-5s.webm
+        buildPhase: resources
+      - path: Packages/Packer/Tests/PackerTests/Fixtures/ref-opus-fd60-5s.wav
+        buildPhase: resources
+    dependencies:
+      - package: Core
+      - package: Packer
+      - package: YouTubeKit
+      - package: Sourcing
+      - package: Downloader
+      - package: Library
+      - package: Recognizer
+      - package: Player
+      - package: Presentation
+      - package: Settings
+      - package: Equalizer
+      - package: Analysis
+        product: Analysis
+      - package: Analysis
+        product: AnalysisStore
+      - package: Separation
+      - package: Mashup
+      - package: LiveCover
+      - package: Repacker
+      - package: Shazam
+      # Пункт управления «Распознать песню» (поток shazam): расширение без App Group.
+      - target: PlastinkaControls
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Н.Музыка
+        # Системные кнопки и подписи (PasteButton «Вставить», «Отменить» в поиске) — по-русски.
+        CFBundleDevelopmentRegion: ru
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # План 20: fetch — фоновая проверка новых релизов (BGAppRefreshTask, ReleasesBackground).
+        UIBackgroundModes: [audio, processing, fetch]
+        # План 07: перепаковка в фоне (RepackBackground); план 05b: загрузки очереди в фоне (DownloadsBackground);
+        # план 20: новые релизы (ReleasesBackground). Без этого ключа регистрация задачи роняет приложение.
+        BGTaskSchedulerPermittedIdentifiers: [plastinka.repack, plastinka.downloads, plastinka.releases]
+        # «Распознать» в «Поиске»: микрофон — только во время записи; наружу уходит отпечаток, не звук.
+        NSMicrophoneUsageDescription: "Н.Музыка слушает микрофон, только пока ты распознаёшь песню. Отпечаток звука считается на телефоне, сервису распознавания уходит только он — сам звук никуда не уходит."
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UIUserInterfaceStyle: Dark
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        # План 06, импорт: «Открыть в Пластинке» для звука. FLAC и Opus объявлены: в системе их UTI может не быть.
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Аудио
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [public.audio, public.mp3, public.mpeg-4-audio, com.microsoft.waveform-audio, org.xiph.flac, org.xiph.opus]
+        UTImportedTypeDeclarations:
+          - UTTypeIdentifier: org.xiph.flac
+            UTTypeDescription: FLAC
+            UTTypeConformsTo: [public.audio]
+            UTTypeTagSpecification:
+              public.filename-extension: [flac]
+              public.mime-type: [audio/flac]
+          - UTTypeIdentifier: org.xiph.opus
+            UTTypeDescription: Opus
+            UTTypeConformsTo: [public.audio]
+            UTTypeTagSpecification:
+              public.filename-extension: [opus]
+              public.mime-type: [audio/ogg]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(PLASTINKA_BUNDLE_ID)
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # Акцент — жёлтый значка (#FFD60A). Приложение только тёмное (UIUserInterfaceStyle: Dark), светлого варианта нет.
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        # Модель разделения (App/Resources/Models/htdemucs.mlpackage) грузится по имени через Separation.ModelStore,
+        # класс-обёртка Xcode не нужен.
+        COREML_CODEGEN_LANGUAGE: None
+      configs:
+        Release:
+          EXCLUDED_SOURCE_FILE_NAMES: "*.webm ref-*.wav"
+  PlastinkaControls:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Controls
+      # Намерение пункта управления описано и здесь, выполняется в приложении.
+      - path: App/Shazam/ShazamLaunch.swift
+    info:
+      path: Controls/Info.plist
+      properties:
+        CFBundleDisplayName: Н.Музыка
+        CFBundleDevelopmentRegion: ru
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(PLASTINKA_BUNDLE_ID).controls
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1"

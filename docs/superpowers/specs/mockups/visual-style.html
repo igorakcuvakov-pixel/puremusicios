@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Пластинка — visual-style.html</title><style>
+    /*
+     * BRAINSTORM COMPANION FRAME TEMPLATE
+     *
+     * This template provides a consistent frame with:
+     * - OS-aware light/dark theming
+     * - Header branding and connection status
+     * - Scrollable main content area
+     * - CSS helpers for common UI patterns
+     *
+     * Content is injected via placeholder comment in #frame-content.
+     */
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; overflow: hidden; }
+
+    /* ===== THEME VARIABLES ===== */
+    :root {
+      --bg-primary: #f5f5f7;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #e5e5e7;
+      --border: #d1d1d6;
+      --text-primary: #1d1d1f;
+      --text-secondary: #86868b;
+      --text-tertiary: #aeaeb2;
+      --accent: #0071e3;
+      --accent-hover: #0077ed;
+      --success: #34c759;
+      --warning: #ff9f0a;
+      --error: #ff3b30;
+      --selected-bg: #e8f4fd;
+      --selected-border: #0071e3;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-primary: #1d1d1f;
+        --bg-secondary: #2d2d2f;
+        --bg-tertiary: #3d3d3f;
+        --border: #424245;
+        --text-primary: #f5f5f7;
+        --text-secondary: #86868b;
+        --text-tertiary: #636366;
+        --accent: #0a84ff;
+        --accent-hover: #409cff;
+        --selected-bg: rgba(10, 132, 255, 0.15);
+        --selected-border: #0a84ff;
+      }
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      display: flex;
+      flex-direction: column;
+      line-height: 1.5;
+    }
+
+    /* ===== FRAME STRUCTURE ===== */
+    .brand { display: flex; align-items: center; min-width: 0; overflow: hidden; color: var(--text-secondary); line-height: 1; }
+    .brand a { color: inherit; text-decoration: none; display: flex; align-items: center; gap: 0.5rem; min-width: 0; max-width: 100%; line-height: 1; }
+    .brand-copy { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1; transform: translateY(-1px); }
+    .brand-logo { display: block; height: 1em; width: auto; max-width: 180px; flex-shrink: 0; filter: invert(1); }
+    @media (prefers-color-scheme: dark) {
+      .brand-logo { filter: none; }
+    }
+    .status { font-size: 0.7rem; color: var(--status-color, var(--success)); display: flex; align-items: center; gap: 0.4rem; justify-self: end; white-space: nowrap; line-height: 1; }
+    .status::before { content: ''; width: 6px; height: 6px; background: var(--status-color, var(--success)); border-radius: 50%; }
+
+    .main { flex: 1; overflow-y: auto; }
+    #frame-content { padding: 2rem; min-height: 100%; }
+
+    .header {
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      padding: 0.5rem 1.5rem;
+      flex-shrink: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 1rem;
+      min-height: 42px;
+    }
+    .header .brand { justify-self: start; width: 100%; font-size: 0.75rem; line-height: 1; }
+    .header .status { grid-column: 2; line-height: 1; }
+    .header span {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+    }
+    .header .selected-text {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 0.5rem; }
+    h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.25rem; }
+    .subtitle { color: var(--text-secondary); margin-bottom: 1.5rem; }
+    .section { margin-bottom: 2rem; }
+    .label { font-size: 0.7rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+
+    /* ===== OPTIONS (for A/B/C choices) ===== */
+    .options { display: flex; flex-direction: column; gap: 0.75rem; }
+    .option {
+      background: var(--bg-secondary);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .option:hover { border-color: var(--accent); }
+    .option.selected { background: var(--selected-bg); border-color: var(--selected-border); }
+    .option .letter {
+      background: var(--bg-tertiary);
+      color: var(--text-secondary);
+      width: 1.75rem; height: 1.75rem;
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 600; font-size: 0.85rem; flex-shrink: 0;
+    }
+    .option.selected .letter { background: var(--accent); color: white; }
+    .option .content { flex: 1; }
+    .option .content h3 { font-size: 0.95rem; margin-bottom: 0.15rem; }
+    .option .content p { color: var(--text-secondary); font-size: 0.85rem; margin: 0; }
+
+    /* ===== CARDS (for showing designs/mockups) ===== */
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+    .card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .card.selected { border-color: var(--selected-border); border-width: 2px; }
+    .card-image { background: var(--bg-tertiary); aspect-ratio: 16/10; display: flex; align-items: center; justify-content: center; }
+    .card-body { padding: 1rem; }
+    .card-body h3 { margin-bottom: 0.25rem; }
+    .card-body p { color: var(--text-secondary); font-size: 0.85rem; }
+
+    /* ===== MOCKUP CONTAINER ===== */
+    .mockup {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+    }
+    .mockup-header {
+      background: var(--bg-tertiary);
+      padding: 0.5rem 1rem;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border);
+    }
+    .mockup-body { padding: 1.5rem; }
+
+    /* ===== SPLIT VIEW (side-by-side comparison) ===== */
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    @media (max-width: 700px) { .split { grid-template-columns: 1fr; } }
+
+    /* ===== PROS/CONS ===== */
+    .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0; }
+    .pros, .cons { background: var(--bg-secondary); border-radius: 8px; padding: 1rem; }
+    .pros h4 { color: var(--success); font-size: 0.85rem; margin-bottom: 0.5rem; }
+    .cons h4 { color: var(--error); font-size: 0.85rem; margin-bottom: 0.5rem; }
+    .pros ul, .cons ul { margin-left: 1.25rem; font-size: 0.85rem; color: var(--text-secondary); }
+    .pros li, .cons li { margin-bottom: 0.25rem; }
+
+    /* ===== PLACEHOLDER (for mockup areas) ===== */
+    .placeholder {
+      background: var(--bg-tertiary);
+      border: 2px dashed var(--border);
+      border-radius: 8px;
+      padding: 2rem;
+      text-align: center;
+      color: var(--text-tertiary);
+    }
+
+    /* ===== INLINE MOCKUP ELEMENTS ===== */
+    .mock-nav { background: var(--accent); color: white; padding: 0.75rem 1rem; display: flex; gap: 1.5rem; font-size: 0.9rem; }
+    .mock-sidebar { background: var(--bg-tertiary); padding: 1rem; min-width: 180px; }
+    .mock-content { padding: 1.5rem; flex: 1; }
+    .mock-button { background: var(--accent); color: white; border: none; padding: 0.5rem 1rem; border-radius: 6px; font-size: 0.85rem; }
+    .mock-input { background: var(--bg-primary); border: 1px solid var(--border); border-radius: 6px; padding: 0.5rem; width: 100%; }
+  
+body{padding:24px}</style><script>function toggleSelect(){}</script></head><body><p class="subtitle" style="margin-bottom:1rem"><b>Решение (2026-12-05):</b> Выбран вариант B «Обложка правит».</p><style>
+.card-image.tall{aspect-ratio:auto;padding:16px 6px;background:var(--bg-tertiary)}
+.ph-row{display:flex;gap:12px;justify-content:center}
+.ph{width:152px;height:322px;border-radius:24px;overflow:hidden;position:relative;display:flex;flex-direction:column;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;box-shadow:0 0 0 5px #111,0 8px 20px rgba(0,0,0,.28)}
+.ph *{box-sizing:border-box}
+.sb{padding:9px 14px 0;font-size:7px;font-weight:600;height:22px}
+.cv{border-radius:4px;flex-shrink:0}
+.g1{background:linear-gradient(135deg,#f6c453,#e8572a)}
+.g2{background:linear-gradient(135deg,#3a7bd5,#00d2ff)}
+.g3{background:linear-gradient(135deg,#232526,#8e9eab)}
+.g4{background:linear-gradient(135deg,#5f2c82,#49a09d)}
+.g5{background:linear-gradient(135deg,#134e5e,#71b280)}
+.rows{flex:1;overflow:hidden}
+.r{display:flex;gap:8px;align-items:center;padding:4px 12px;font-size:8.5px;line-height:1.25}
+.r .t{min-width:0;flex:1}
+.r b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.r span{font-size:7.5px;opacity:.55}
+.mini{display:flex;align-items:center;gap:7px;margin:0 6px;padding:6px 8px;border-radius:9px;font-size:8px}
+.mini .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.tabs{display:flex;justify-content:space-around;padding:7px 0 12px;font-size:7px;opacity:.6}
+.tabs .on{opacity:1;font-weight:700}
+.np{flex:1;display:flex;flex-direction:column;padding:0 14px}
+.ctrl{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+/* C */
+.mono{font-family:ui-monospace,Menlo,monospace}
+.badge{font-size:6px;padding:1px 3px;border-radius:3px;border:1px solid;font-weight:700;letter-spacing:.3px}
+.wave{display:flex;align-items:center;gap:1.5px;height:26px;margin-top:10px}
+.wave i{display:block;width:2px;border-radius:1px}
+</style>
+
+<h2>Какое настроение интерфейса ближе?</h2>
+<p class="subtitle">Каждый вариант показан на двух экранах: лента «Мне нравится» и экран «Сейчас играет». Здесь важно общее ощущение, а не пиксели: детали поправим потом. Можно выбрать один вариант или назвать, что взять из разных.</p>
+
+<div class="cards">
+
+<!-- ============ A ============ -->
+<div class="card" data-choice="a-quiet" onclick="toggleSelect(this)">
+ <div class="card-image tall"><div class="ph-row">
+  <div class="ph" style="background:#fff;color:#111">
+    <div class="sb">9:41</div>
+    <div style="padding:6px 12px 0;font-size:17px;font-weight:750;letter-spacing:-.4px">Мне нравится</div>
+    <div style="padding:2px 12px 8px;font-size:7.5px;color:#999">214 треков · 13 ч</div>
+    <div class="rows">
+      <div class="r"><div class="cv g1" style="width:26px;height:26px"></div><div class="t"><b style="color:#e8572a">Звезда по имени Солнце</b><span>Кино</span></div><span style="color:#e8572a;opacity:1">▮▮▮</span></div>
+      <div class="r"><div class="cv g2" style="width:26px;height:26px"></div><div class="t"><b>Weird Fishes</b><span>Radiohead</span></div></div>
+      <div class="r"><div class="cv g3" style="width:26px;height:26px"></div><div class="t"><b>Судно</b><span>Molchat Doma</span></div></div>
+      <div class="r"><div class="cv g4" style="width:26px;height:26px"></div><div class="t"><b>Roygbiv</b><span>Boards of Canada</span></div></div>
+      <div class="r"><div class="cv g5" style="width:26px;height:26px"></div><div class="t"><b>Kerala</b><span>Bonobo</span></div></div>
+      <div class="r"><div class="cv g2" style="width:26px;height:26px"></div><div class="t"><b>Teardrop</b><span>Massive Attack</span></div></div>
+    </div>
+    <div class="mini" style="background:#f2f2f4"><div class="cv g1" style="width:20px;height:20px"></div><div class="t">Звезда по имени Солнце</div><span>❚❚</span></div>
+    <div class="tabs"><span class="on">Главная</span><span>Поиск</span><span>Моё</span></div>
+  </div>
+  <div class="ph" style="background:#fff;color:#111">
+    <div class="sb">9:41</div>
+    <div class="np">
+      <div style="font-size:7px;color:#999;text-align:center;margin:4px 0 12px">⌄</div>
+      <div class="cv g1" style="width:124px;height:124px;border-radius:10px"></div>
+      <div style="margin-top:16px;font-size:11.5px;font-weight:700">Звезда по имени Солнце</div>
+      <div style="font-size:9px;color:#999;margin-top:2px">Кино</div>
+      <div style="margin-top:14px;height:2px;background:#eee;border-radius:1px"><div style="width:38%;height:2px;background:#111;border-radius:1px"></div></div>
+      <div style="display:flex;justify-content:space-between;font-size:6.5px;color:#aaa;margin-top:3px"><span>1:32</span><span>−2:13</span></div>
+      <div class="ctrl" style="font-size:13px;padding:0 6px"><span style="font-size:10px;color:#bbb">♡</span><span>⏮</span><span style="font-size:18px">❚❚</span><span>⏭</span><span style="font-size:10px;color:#bbb">≡</span></div>
+    </div>
+  </div>
+ </div></div>
+ <div class="card-body">
+  <h3>A. Тишина</h3>
+  <p>Светлый или тёмный, следует системе. Акцент один. Главное — шрифт и воздух, хрома нет. Ближе всего к Apple Music, только без витрин.</p>
+ </div>
+</div>
+
+<!-- ============ B ============ -->
+<div class="card" data-choice="b-cover" onclick="toggleSelect(this)">
+ <div class="card-image tall"><div class="ph-row">
+  <div class="ph" style="background:linear-gradient(180deg,#6b2f17 0%,#2a140c 42%,#0e0e0f 70%);color:#fff">
+    <div class="sb">9:41</div>
+    <div style="display:flex;gap:9px;align-items:flex-end;padding:8px 12px 10px">
+      <div class="cv g1" style="width:52px;height:52px;border-radius:7px;box-shadow:0 6px 14px rgba(0,0,0,.5)"></div>
+      <div><div style="font-size:14px;font-weight:800;letter-spacing:-.3px">Мне нравится</div><div style="font-size:7px;opacity:.6;margin-top:2px">214 треков</div>
+      <div style="margin-top:5px;display:inline-block;background:#fff;color:#111;font-size:7px;font-weight:700;padding:3px 8px;border-radius:9px">▶ Слушать</div></div>
+    </div>
+    <div class="rows">
+      <div class="r"><div class="cv g1" style="width:30px;height:30px;border-radius:6px"></div><div class="t"><b>Звезда по имени Солнце</b><span>Кино</span></div></div>
+      <div class="r"><div class="cv g2" style="width:30px;height:30px;border-radius:6px"></div><div class="t"><b>Weird Fishes</b><span>Radiohead</span></div></div>
+      <div class="r"><div class="cv g3" style="width:30px;height:30px;border-radius:6px"></div><div class="t"><b>Судно</b><span>Molchat Doma</span></div></div>
+      <div class="r"><div class="cv g4" style="width:30px;height:30px;border-radius:6px"></div><div class="t"><b>Roygbiv</b><span>Boards of Canada</span></div></div>
+      <div class="r"><div class="cv g5" style="width:30px;height:30px;border-radius:6px"></div><div class="t"><b>Kerala</b><span>Bonobo</span></div></div>
+    </div>
+    <div class="mini" style="background:rgba(120,55,25,.55);backdrop-filter:blur(6px)"><div class="cv g1" style="width:20px;height:20px"></div><div class="t">Звезда по имени Солнце</div><span>❚❚</span></div>
+    <div class="tabs"><span class="on">Главная</span><span>Поиск</span><span>Моё</span></div>
+  </div>
+  <div class="ph" style="color:#fff;background:#120a06">
+    <div style="position:absolute;inset:-30px;background:linear-gradient(160deg,#f6c453,#e8572a 45%,#3a1608);filter:blur(22px);opacity:.75"></div>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.55))"></div>
+    <div style="position:relative;display:flex;flex-direction:column;height:100%">
+      <div class="sb">9:41</div>
+      <div class="np" style="align-items:center">
+        <div style="font-size:7px;opacity:.7;margin:4px 0 12px">⌄</div>
+        <div class="cv g1" style="width:118px;height:118px;border-radius:12px;box-shadow:0 12px 26px rgba(0,0,0,.45)"></div>
+        <div style="margin-top:18px;font-size:12px;font-weight:800;text-align:center">Звезда по имени Солнце</div>
+        <div style="font-size:9px;opacity:.7;margin-top:2px">Кино</div>
+        <div style="margin-top:14px;width:100%;height:3px;background:rgba(255,255,255,.25);border-radius:2px"><div style="width:38%;height:3px;background:#fff;border-radius:2px"></div></div>
+        <div class="ctrl" style="width:100%;font-size:14px;padding:0 4px"><span style="font-size:11px">♥</span><span>⏮</span><span style="font-size:13px;background:#fff;color:#111;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center">❚❚</span><span>⏭</span><span style="font-size:11px;opacity:.7">≡</span></div>
+      </div>
+    </div>
+  </div>
+ </div></div>
+ <div class="card-body">
+  <h3>B. Обложка правит</h3>
+  <p>Тёмная тема. Цвета экрана берутся из обложки, на фоне плеера размытая обложка. Атмосферно, как «Моя волна» в Яндексе, так что обложки здесь особенно важны.</p>
+ </div>
+</div>
+
+<!-- ============ C ============ -->
+<div class="card" data-choice="c-deck" onclick="toggleSelect(this)">
+ <div class="card-image tall"><div class="ph-row">
+  <div class="ph" style="background:#0b0c0e;color:#d9dce0">
+    <div class="sb">9:41</div>
+    <div style="padding:6px 12px 2px;font-size:12px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline">Мне нравится<span class="mono" style="font-size:7px;opacity:.5">214 · 13h</span></div>
+    <div class="mono" style="padding:0 12px 6px;font-size:6.5px;color:#3ddc84">▸ новые сверху · ↯ 2 качаются</div>
+    <div class="rows">
+      <div class="r" style="padding:3px 12px;background:rgba(61,220,132,.08)"><div class="cv g1" style="width:20px;height:20px;border-radius:2px"></div><div class="t"><b style="color:#3ddc84">Звезда по имени Солнце</b><span>Кино</span></div><div style="text-align:right"><span class="badge" style="color:#ff5c5c">YT</span><div class="mono" style="font-size:6px;opacity:.5;margin-top:2px">m4a·128</div></div></div>
+      <div class="r" style="padding:3px 12px"><div class="cv g2" style="width:20px;height:20px;border-radius:2px"></div><div class="t"><b>Weird Fishes</b><span>Radiohead</span></div><div style="text-align:right"><span class="badge" style="color:#7aa8ff">SL</span><div class="mono" style="font-size:6px;opacity:.5;margin-top:2px">flac</div></div></div>
+      <div class="r" style="padding:3px 12px"><div class="cv g3" style="width:20px;height:20px;border-radius:2px"></div><div class="t"><b>Судно</b><span>Molchat Doma</span></div><div style="text-align:right"><span class="badge" style="color:#38c3c3">BC</span><div class="mono" style="font-size:6px;opacity:.5;margin-top:2px">mp3·320</div></div></div>
+      <div class="r" style="padding:3px 12px"><div class="cv g4" style="width:20px;height:20px;border-radius:2px"></div><div class="t"><b>Roygbiv</b><span>Boards of Canada</span></div><div style="text-align:right"><span class="badge" style="color:#c9a227">TR</span><div class="mono" style="font-size:6px;opacity:.5;margin-top:2px">flac</div></div></div>
+      <div class="r" style="padding:3px 12px;opacity:.5"><div class="cv g5" style="width:20px;height:20px;border-radius:2px"></div><div class="t"><b>Kerala</b><span>Bonobo</span></div><div class="mono" style="font-size:6.5px;color:#3ddc84">↯ 64%</div></div>
+      <div class="r" style="padding:3px 12px"><div class="cv g2" style="width:20px;height:20px;border-radius:2px"></div><div class="t"><b>Teardrop</b><span>Massive Attack</span></div><div style="text-align:right"><span class="badge" style="color:#ff5c5c">YT</span><div class="mono" style="font-size:6px;opacity:.5;margin-top:2px">m4a·128</div></div></div>
+    </div>
+    <div style="margin:0 6px;border-top:2px solid #3ddc84;border-radius:2px"></div>
+    <div class="mini" style="background:#16181b;margin-top:0;border-radius:0 0 8px 8px"><div class="cv g1" style="width:18px;height:18px;border-radius:2px"></div><div class="t">Звезда по имени Солнце</div><span class="mono" style="font-size:7px">1:32</span><span>❚❚</span></div>
+    <div class="tabs mono"><span class="on" style="color:#3ddc84">главная</span><span>поиск</span><span>моё</span></div>
+  </div>
+  <div class="ph" style="background:#0b0c0e;color:#d9dce0">
+    <div class="sb">9:41</div>
+    <div class="np">
+      <div style="display:flex;gap:9px;margin-top:10px">
+        <div class="cv g1" style="width:62px;height:62px;border-radius:3px"></div>
+        <div style="min-width:0"><div style="font-size:10px;font-weight:700;line-height:1.2">Звезда по имени Солнце</div><div style="font-size:8px;opacity:.6;margin-top:2px">Кино · 1989</div>
+        <div style="margin-top:5px"><span class="badge" style="color:#ff5c5c">YT</span></div></div>
+      </div>
+      <div class="wave">
+        <i style="height:8px;background:#3ddc84"></i><i style="height:14px;background:#3ddc84"></i><i style="height:20px;background:#3ddc84"></i><i style="height:12px;background:#3ddc84"></i><i style="height:24px;background:#3ddc84"></i><i style="height:16px;background:#3ddc84"></i><i style="height:10px;background:#3ddc84"></i><i style="height:22px;background:#3ddc84"></i><i style="height:18px;background:#3ddc84"></i><i style="height:12px;background:#3ddc84"></i><i style="height:20px;background:#3ddc84"></i><i style="height:9px;background:#3ddc84"></i><i style="height:15px;background:#3ddc84"></i><i style="height:22px;background:#3a3d42"></i><i style="height:13px;background:#3a3d42"></i><i style="height:19px;background:#3a3d42"></i><i style="height:24px;background:#3a3d42"></i><i style="height:11px;background:#3a3d42"></i><i style="height:17px;background:#3a3d42"></i><i style="height:21px;background:#3a3d42"></i><i style="height:8px;background:#3a3d42"></i><i style="height:14px;background:#3a3d42"></i><i style="height:20px;background:#3a3d42"></i><i style="height:12px;background:#3a3d42"></i><i style="height:18px;background:#3a3d42"></i><i style="height:10px;background:#3a3d42"></i><i style="height:16px;background:#3a3d42"></i><i style="height:22px;background:#3a3d42"></i><i style="height:9px;background:#3a3d42"></i><i style="height:13px;background:#3a3d42"></i><i style="height:19px;background:#3a3d42"></i><i style="height:7px;background:#3a3d42"></i><i style="height:12px;background:#3a3d42"></i>
+      </div>
+      <div class="mono" style="display:flex;justify-content:space-between;font-size:6.5px;opacity:.5;margin-top:3px"><span>01:32</span><span>03:45</span></div>
+      <div class="ctrl" style="font-size:12px;padding:0 4px"><span style="font-size:10px;color:#3ddc84">♥</span><span>⏮</span><span style="font-size:15px">❚❚</span><span>⏭</span><span style="font-size:10px;opacity:.6">≡</span></div>
+      <div class="mono" style="margin-top:12px;font-size:6.5px;line-height:1.6;opacity:.55;border-top:1px solid #222;padding-top:6px">
+        AAC 129 kbps · 44.1 kHz<br>почему: ты слушал Кино 14× за неделю<br>далее → Molchat Doma — Судно
+      </div>
+    </div>
+  </div>
+ </div></div>
+ <div class="card-body">
+  <h3>C. Приборная панель</h3>
+  <p>Плотно, тёмная тема, видны технические детали: источник, формат, ход загрузки, волна трека. Рекомендации прямо говорят, почему выбран трек. Ближе к Plexamp или foobar.</p>
+ </div>
+</div>
+
+</div>
+</body></html>

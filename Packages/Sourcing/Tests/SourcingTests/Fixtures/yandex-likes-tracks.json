@@ -1,0 +1,4 @@
+{"invocationInfo":{"hostname":"fixture","req-id":"plastinka-09","exec-duration-millis":5},"result":{"library":{"uid":1001,"revision":42,"tracks":[
+{"id":"1710811","albumId":"192737","timestamp":"2026-11-30T20:15:03+00:00"},
+{"id":"33311009","albumId":"4180812","timestamp":"2026-10-01T08:00:00.123+00:00"},
+{"id":"51385674","albumId":"7019257","timestamp":"2025-05-20T12:00:00+00:00"}]}}}

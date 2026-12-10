@@ -1,0 +1,63 @@
+{
+ "metadata": {
+  "identifier": "true-love-waits-mp-3-160-k",
+  "mediatype": "audio",
+  "collection": "opensource_audio",
+  "creator": "Radiohead & Arctic Monkeys ",
+  "description": "A song from Radiohead and Artic Monkeys ",
+  "subject": "Song",
+  "title": "True Love Waits( MP 3 160 K)",
+  "publicdate": "2026-06-15 12:18:21",
+  "uploader": "redacted@example.org"
+ },
+ "files": [
+  {
+   "name": "Arabella(MP3_160K).mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "title": "Arabella",
+   "artist": "Arctic Monkeys",
+   "creator": "Arctic Monkeys",
+   "album": "AM",
+   "track": "01",
+   "length": "207.36",
+   "size": "4172443"
+  },
+  {
+   "name": "R U Mine_(MP3_160K).mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "title": "R U Mine?",
+   "artist": "Arctic Monkeys",
+   "creator": "Arctic Monkeys",
+   "album": "AM",
+   "track": "02",
+   "length": "201.74",
+   "size": "4060392"
+  },
+  {
+   "name": "Snap Out Of It(MP3_160K).mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "title": "Snap Out Of It",
+   "artist": "Arctic Monkeys",
+   "creator": "Arctic Monkeys",
+   "album": "AM",
+   "track": "03",
+   "length": "193.03",
+   "size": "3885810"
+  },
+  {
+   "name": "True Love Waits(MP3_160K).mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "title": "True Love Waits",
+   "artist": "Radiohead",
+   "creator": "Radiohead",
+   "album": "A Moon Shaped Pool",
+   "track": "04",
+   "length": "283.46",
+   "size": "5730015"
+  }
+ ]
+}

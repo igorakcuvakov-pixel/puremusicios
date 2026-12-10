@@ -1,0 +1,413 @@
+{
+ "collection": [
+  {
+   "id": 2366118086,
+   "kind": "track",
+   "title": "One More Time",
+   "user": {
+    "username": "Daft Punk",
+    "avatar_url": "https://i1.sndcdn.com/avatars-000212547066-q3gomi-large.jpg",
+    "permalink": "daftpunkofficialmusic"
+   },
+   "publisher_metadata": {
+    "id": 2366118086,
+    "artist": "Daft Punk",
+    "album_title": "Discovery",
+    "isrc": "GBDUW0000053",
+    "release_title": "One More Time"
+   },
+   "duration": 30000,
+   "full_duration": 320357,
+   "policy": "SNIP",
+   "streamable": true,
+   "artwork_url": "https://i1.sndcdn.com/artworks-sFq8morPTcqX-0-large.jpg",
+   "permalink_url": "https://soundcloud.com/daftpunkofficialmusic/one-more-time-2",
+   "track_authorization": "FIXTURE.track-authorization.jwt",
+   "media": {
+    "transcodings": [
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2366118086/559c7601-cce8-42c7-a040-2c97212c1eea/preview/hls",
+      "preset": "mp3_1_0",
+      "duration": 30000,
+      "snipped": true,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mpeg"
+      },
+      "quality": "sq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2366118086/559c7601-cce8-42c7-a040-2c97212c1eea/preview/progressive",
+      "preset": "mp3_1_0",
+      "duration": 30000,
+      "snipped": true,
+      "format": {
+       "protocol": "progressive",
+       "mime_type": "audio/mpeg"
+      },
+      "quality": "sq"
+     }
+    ]
+   },
+   "monetization_model": "NOT_APPLICABLE",
+   "genre": "Electronic"
+  },
+  {
+   "id": 199428706,
+   "kind": "track",
+   "title": "One More Time",
+   "user": {
+    "username": "Daft Punk",
+    "avatar_url": "https://i1.sndcdn.com/avatars-000139637419-zpe8sj-large.jpg",
+    "permalink": "daft-punk-id"
+   },
+   "publisher_metadata": null,
+   "duration": 322606,
+   "full_duration": 322616,
+   "policy": "ALLOW",
+   "streamable": true,
+   "artwork_url": null,
+   "permalink_url": "https://soundcloud.com/daft-punk-id/daft-punk-one-more-time",
+   "track_authorization": "FIXTURE.track-authorization.jwt",
+   "media": {
+    "transcodings": [
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/731782f0-a2aa-4a84-ae28-ec95d67b7d13/stream/hls",
+      "preset": "aac_160k",
+      "duration": 322606,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "sq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/b3c6c0e4-09b8-41b7-94b5-4594e455a860/stream/hls",
+      "preset": "aac_96k",
+      "duration": 322606,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "lq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/b16dc7fd-6058-4840-9ee3-a5d787b10db1/stream/hls",
+      "preset": "abr_sq",
+      "duration": 322606,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mpegurl"
+      },
+      "quality": "sq"
+     }
+    ]
+   },
+   "monetization_model": "NOT_APPLICABLE",
+   "genre": "DaftPunk"
+  },
+  {
+   "id": 2158904142,
+   "kind": "track",
+   "title": "Daft Punk - One More Time (Valmer Edit) [HZRX]",
+   "user": {
+    "username": "HOUZ",
+    "avatar_url": "https://i1.sndcdn.com/avatars-2co0NLcU7S24XwxK-P98OWA-large.jpg",
+    "permalink": "houzmusicblog"
+   },
+   "publisher_metadata": {
+    "id": 2158904142,
+    "artist": "HOUZ",
+    "isrc": "QZJRC2542047"
+   },
+   "duration": 313767,
+   "full_duration": 313757,
+   "policy": "ALLOW",
+   "streamable": true,
+   "artwork_url": "https://i1.sndcdn.com/artworks-ls0oyesxJnnERp1r-TRNE3A-large.jpg",
+   "permalink_url": "https://soundcloud.com/houzmusicblog/daft-punk-one-more-time-valmer-edit-hzrx",
+   "track_authorization": "FIXTURE.track-authorization.jwt",
+   "media": {
+    "transcodings": [
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2158904142/1181941e-8fc9-4c2c-bce7-ead73f371b25/stream/hls",
+      "preset": "aac_160k",
+      "duration": 313767,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "sq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2158904142/0fff9bc1-7571-4dd4-93ce-7e9b466841fe/stream/hls",
+      "preset": "aac_96k",
+      "duration": 313767,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "lq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2158904142/d7f3dfe6-132a-444c-bd31-7fff4d4750be/stream/hls",
+      "preset": "abr_sq",
+      "duration": 313767,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mpegurl"
+      },
+      "quality": "sq"
+     }
+    ]
+   },
+   "monetization_model": "NOT_APPLICABLE",
+   "genre": "House"
+  },
+  {
+   "id": 1998011099,
+   "kind": "track",
+   "title": "One More Time (Blocked Upload)",
+   "user": {
+    "username": "camoufly",
+    "avatar_url": "https://i1.sndcdn.com/avatars-rmHkoZY2JRoX3suN-UL0qCw-large.jpg",
+    "permalink": "camouflybeats"
+   },
+   "publisher_metadata": {
+    "id": 1998011051,
+    "artist": "camoufly, Daft Punk"
+   },
+   "duration": 195706,
+   "full_duration": 195709,
+   "policy": "BLOCK",
+   "streamable": true,
+   "artwork_url": "https://i1.sndcdn.com/artworks-6OFzWwyGIsyU7DQX-uDwZhw-large.jpg",
+   "permalink_url": "https://soundcloud.com/camoufly/blocked",
+   "track_authorization": "FIXTURE.track-authorization.jwt",
+   "media": {
+    "transcodings": [
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1998011051/1340662f-85ae-42d5-9a84-e171d94e68c8/stream/hls",
+      "preset": "aac_160k",
+      "duration": 195706,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "sq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1998011051/5b94db32-3978-4f1a-9814-066351842752/stream/hls",
+      "preset": "aac_96k",
+      "duration": 195706,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "lq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1998011051/a6a28d24-5013-4aa3-ac8c-5b8d20e06da9/stream/hls",
+      "preset": "abr_sq",
+      "duration": 195706,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mpegurl"
+      },
+      "quality": "sq"
+     }
+    ]
+   },
+   "monetization_model": "NOT_APPLICABLE",
+   "genre": "Dance & EDM"
+  },
+  {
+   "id": 1774337781,
+   "kind": "track",
+   "title": "Daft Punk - One More Time (Maesic & FromParis Remix)",
+   "user": {
+    "username": "Maesic",
+    "avatar_url": "https://i1.sndcdn.com/avatars-MXtXpsDEPQfLxPQP-KbQOyg-large.jpg",
+    "permalink": "iammaesic"
+   },
+   "publisher_metadata": {
+    "id": 1774337781
+   },
+   "duration": 299062,
+   "full_duration": 299050,
+   "policy": "ALLOW",
+   "streamable": true,
+   "artwork_url": "https://i1.sndcdn.com/artworks-Pim2Oz2ejQwhWaVZ-gtY3ug-large.jpg",
+   "permalink_url": "https://soundcloud.com/iammaesic/one-more-time-maesic-fromparis-remix",
+   "track_authorization": "FIXTURE.track-authorization.jwt",
+   "media": {
+    "transcodings": [
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1774337781/c393b6e8-b50d-4ac1-a10e-702804f253ba/stream/hls",
+      "preset": "aac_160k",
+      "duration": 299062,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "sq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1774337781/086b2f93-8929-4284-8aad-31bf2ca70bd2/stream/hls",
+      "preset": "aac_96k",
+      "duration": 299062,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "lq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1774337781/3935e8b2-04d0-47ad-bdb2-ef07858a2021/stream/hls",
+      "preset": "abr_sq",
+      "duration": 299062,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mpegurl"
+      },
+      "quality": "sq"
+     }
+    ]
+   },
+   "monetization_model": "NOT_APPLICABLE",
+   "genre": "Dance & EDM"
+  },
+  {
+   "id": 199428799,
+   "kind": "track",
+   "title": "One More Time",
+   "user": {
+    "username": "Daft Punk",
+    "avatar_url": "https://i1.sndcdn.com/avatars-000139637419-zpe8sj-large.jpg",
+    "permalink": "daft-punk-id"
+   },
+   "publisher_metadata": null,
+   "duration": 30000,
+   "full_duration": 322616,
+   "policy": "ALLOW",
+   "streamable": true,
+   "artwork_url": null,
+   "permalink_url": "https://soundcloud.com/daft-punk-id/short",
+   "track_authorization": "FIXTURE.track-authorization.jwt",
+   "media": {
+    "transcodings": [
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/731782f0-a2aa-4a84-ae28-ec95d67b7d13/stream/hls",
+      "preset": "aac_160k",
+      "duration": 322606,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "sq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/b3c6c0e4-09b8-41b7-94b5-4594e455a860/stream/hls",
+      "preset": "aac_96k",
+      "duration": 322606,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "lq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/b16dc7fd-6058-4840-9ee3-a5d787b10db1/stream/hls",
+      "preset": "abr_sq",
+      "duration": 322606,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mpegurl"
+      },
+      "quality": "sq"
+     }
+    ]
+   },
+   "monetization_model": "NOT_APPLICABLE",
+   "genre": "DaftPunk"
+  },
+  {
+   "id": 1998011051,
+   "kind": "track",
+   "title": "Baby / One More Time (camoufly Edit)",
+   "user": {
+    "username": "camoufly",
+    "avatar_url": "https://i1.sndcdn.com/avatars-rmHkoZY2JRoX3suN-UL0qCw-large.jpg",
+    "permalink": "camouflybeats"
+   },
+   "publisher_metadata": {
+    "id": 1998011051,
+    "artist": "camoufly, Daft Punk"
+   },
+   "duration": 195706,
+   "full_duration": 195709,
+   "policy": "ALLOW",
+   "streamable": true,
+   "artwork_url": "https://i1.sndcdn.com/artworks-6OFzWwyGIsyU7DQX-uDwZhw-large.jpg",
+   "permalink_url": "https://soundcloud.com/camouflybeats/babyonemoretime",
+   "track_authorization": "FIXTURE.track-authorization.jwt",
+   "media": {
+    "transcodings": [
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1998011051/1340662f-85ae-42d5-9a84-e171d94e68c8/stream/hls",
+      "preset": "aac_160k",
+      "duration": 195706,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "sq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1998011051/5b94db32-3978-4f1a-9814-066351842752/stream/hls",
+      "preset": "aac_96k",
+      "duration": 195706,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      "quality": "lq"
+     },
+     {
+      "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1998011051/a6a28d24-5013-4aa3-ac8c-5b8d20e06da9/stream/hls",
+      "preset": "abr_sq",
+      "duration": 195706,
+      "snipped": false,
+      "format": {
+       "protocol": "hls",
+       "mime_type": "audio/mpegurl"
+      },
+      "quality": "sq"
+     }
+    ]
+   },
+   "monetization_model": "NOT_APPLICABLE",
+   "genre": "Dance & EDM"
+  }
+ ],
+ "total_results": 7,
+ "next_href": null,
+ "query_urn": "soundcloud:search:FIXTURE"
+}

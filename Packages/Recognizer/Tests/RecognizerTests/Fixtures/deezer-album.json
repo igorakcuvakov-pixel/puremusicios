@@ -1,0 +1,14 @@
+{
+ "data": [
+  {
+   "type": "album",
+   "title": "Звезда по имени Солнце",
+   "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4076a916063e924824664e18292fad2/250x250-000000-80-0-0.jpg",
+   "cover_xl": "https://cdn-images.dzcdn.net/images/cover/b4076a916063e924824664e18292fad2/1000x1000-000000-80-0-0.jpg",
+   "artist": {
+    "name": "Кино"
+   }
+  }
+ ],
+ "total": 1
+}

@@ -1,0 +1,1 @@
+{"invocationInfo": {"hostname": "fixture", "req-id": "plastinka-29"}, "result": [{"codec": "mp3", "gain": false, "preview": true, "downloadInfoUrl": "https://api.music.yandex.net/get-mp3/FIXTURE-preview?sign=fixture&ts=1a24ce39b60", "direct": false, "bitrateInKbps": 128}]}

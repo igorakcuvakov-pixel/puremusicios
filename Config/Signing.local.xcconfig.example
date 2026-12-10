@@ -1,0 +1,5 @@
+// Скопировать в Config/Signing.local.xcconfig (он в .gitignore) и вписать свои значения.
+// DEVELOPMENT_TEAM — 10 символов Personal Team; см. задачу 11, шаг 5.
+DEVELOPMENT_TEAM =
+// Уникальный идентификатор, например com.<ваше-имя>.plastinka
+PLASTINKA_BUNDLE_ID = com.example.plastinka

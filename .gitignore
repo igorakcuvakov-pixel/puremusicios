@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcodeproj
+App/Info.plist
+Controls/Info.plist
+Config/Signing.local.xcconfig
+build/
+App/Resources/Models/htdemucs.mlpackage/

@@ -1,0 +1,35 @@
+{
+ "resultCount": 3,
+ "results": [
+  {
+   "wrapperType": "track",
+   "kind": "song",
+   "trackName": "Звезда по имени Солнце",
+   "artistName": "Kino",
+   "collectionName": "Звезда по имени Солнце",
+   "releaseDate": "1988-01-01T12:00:00Z",
+   "trackTimeMillis": 226067,
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/7b/42/777b4246-02ba-e1ea-eaee-c574a3350ca1/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "wrapperType": "track",
+   "kind": "song",
+   "trackName": "Пачка сигарет",
+   "artistName": "Kino",
+   "collectionName": "Звезда по имени Солнце",
+   "releaseDate": "1989-01-01T12:00:00Z",
+   "trackTimeMillis": 266018,
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/7b/42/777b4246-02ba-e1ea-eaee-c574a3350ca1/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "wrapperType": "track",
+   "kind": "song",
+   "trackName": "Звезда по имени Солнце",
+   "artistName": "Kino & Igor Vdovin",
+   "collectionName": "Игла Remix",
+   "releaseDate": "2010-01-01T12:00:00Z",
+   "trackTimeMillis": 190560,
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/a3/86/74/a38674c9-1132-422f-44f6-ade80dc3d57c/cover.jpg/100x100bb.jpg"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+{"invocationInfo":{"hostname":"fixture","req-id":"plastinka-09","exec-duration-millis":3},"result":{"owner":{"uid":2002,"login":"friend.test"},"uid":2002,"kind":1010,"title":"Плейлист друга","trackCount":1,"tracks":[
+{"id":777,"albumId":88,"originalIndex":0,"timestamp":"2026-08-20T10:00:00+00:00"}
+]}}

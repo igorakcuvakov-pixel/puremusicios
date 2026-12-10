@@ -1,0 +1,23 @@
+{
+  "invocationInfo": {"hostname": "fixture", "req-id": "plastinka-trackedit", "exec-duration-millis": 4},
+  "result": {
+    "type": "artist",
+    "page": 0,
+    "perPage": 10,
+    "text": "кино",
+    "artists": {
+      "total": 3,
+      "perPage": 10,
+      "order": 0,
+      "results": [
+        {"id": 2006, "name": "Кино", "various": false, "composer": false,
+         "cover": {"type": "from-artist-photos", "prefix": "kino/", "uri": "avatars.yandex.net/get-music-content/2006/kino/%%"},
+         "genres": ["rusrock"]},
+        {"id": 41155, "name": "Кино в цвете", "various": false, "composer": false, "genres": []},
+        {"id": 900001, "name": "", "various": false},
+        {"name": "Без id"},
+        {"id": 77, "name": "Кинолента", "ogImage": "avatars.yandex.net/get-music-content/77/og/%%"}
+      ]
+    }
+  }
+}

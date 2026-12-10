@@ -1,0 +1,21 @@
+{
+ "resultCount": 2,
+ "results": [
+  {
+   "wrapperType": "collection",
+   "collectionType": "Album",
+   "collectionName": "Звезда по имени Солнце",
+   "artistName": "Kino",
+   "releaseDate": "1989-01-01T08:00:00Z",
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/7b/42/777b4246-02ba-e1ea-eaee-c574a3350ca1/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "wrapperType": "collection",
+   "collectionType": "Album",
+   "collectionName": "Звезда по имени Солнце (A Star Called the Sun) - Single",
+   "artistName": "Campfire Stalker",
+   "releaseDate": "2024-09-18T07:00:00Z",
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/23/97/c2239750-6d0c-dc42-2561-c1bbd141de2f/artwork.jpg/100x100bb.jpg"
+  }
+ ]
+}

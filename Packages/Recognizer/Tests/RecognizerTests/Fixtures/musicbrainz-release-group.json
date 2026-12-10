@@ -1,0 +1,18 @@
+{
+ "count": 1,
+ "offset": 0,
+ "release-groups": [
+  {
+   "id": "dc09a068-cac5-3b2e-8ca3-cb6b230237cb",
+   "score": 100,
+   "title": "Звезда по имени Солнце",
+   "primary-type": "Album",
+   "first-release-date": "1989",
+   "artist-credit": [
+    {
+     "name": "Кино"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"invocationInfo":{"hostname":"fixture","req-id":"plastinka-09","exec-duration-millis":6},"result":{"owner":{"uid":1001,"login":"plastinka.test"},"uid":1001,"kind":1003,"title":"Дорога","trackCount":2,"tracks":[
+{"id":999,"originalIndex":0,"timestamp":"2026-09-01T07:00:00+00:00","track":{"id":"999","title":"Последний герой","durationMs":240000,"artists":[{"id":2006,"name":"Кино"}],"albums":[{"id":4766,"title":"Ночь","year":1986,"coverUri":"avatars.yandex.net/get-music-content/5000/noch.a.4766-1/%%"}]}},
+{"id":1710811,"originalIndex":1,"timestamp":"2026-09-02T07:00:00+00:00","track":{"id":"1710811","title":"Группа крови","durationMs":285000,"coverUri":"avatars.yandex.net/get-music-content/97284/gk.a.192737-1/%%","artists":[{"id":2006,"name":"Кино"}],"albums":[{"id":192737,"title":"Группа крови","year":1988}]}}
+]}}

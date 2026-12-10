@@ -1,0 +1,33 @@
+{
+ "data": [
+  {
+   "type": "track",
+   "title": "Звезда по имени Солнце",
+   "title_short": "Звезда по имени Солнце",
+   "duration": 225,
+   "artist": {
+    "name": "Кино"
+   },
+   "album": {
+    "title": "Звезда по имени Солнце",
+    "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4076a916063e924824664e18292fad2/250x250-000000-80-0-0.jpg",
+    "cover_xl": "https://cdn-images.dzcdn.net/images/cover/b4076a916063e924824664e18292fad2/1000x1000-000000-80-0-0.jpg"
+   }
+  },
+  {
+   "type": "track",
+   "title": "Звезда по имени Солнце",
+   "title_short": "Звезда по имени Солнце",
+   "duration": 204,
+   "artist": {
+    "name": "Кино"
+   },
+   "album": {
+    "title": "Легенда",
+    "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72854c811a50236b48b8998221bd764e/250x250-000000-80-0-0.jpg",
+    "cover_xl": "https://cdn-images.dzcdn.net/images/cover/72854c811a50236b48b8998221bd764e/1000x1000-000000-80-0-0.jpg"
+   }
+  }
+ ],
+ "total": 2
+}

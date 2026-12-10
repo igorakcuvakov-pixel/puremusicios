@@ -1,0 +1,4 @@
+{"invocationInfo":{"hostname":"fixture","req-id":"plastinka-09","exec-duration-millis":3},"result":[
+{"timestamp":"2026-08-15T10:00:00+00:00","playlist":{"owner":{"uid":2002,"login":"friend.test"},"uid":2002,"kind":1010,"title":"Плейлист друга","trackCount":1}},
+{"timestamp":"2026-08-16T10:00:00+00:00","playlist":{"owner":{"uid":2002,"login":"friend.test"},"uid":2002,"kind":1011,"title":"Скрытый","trackCount":4}}
+]}

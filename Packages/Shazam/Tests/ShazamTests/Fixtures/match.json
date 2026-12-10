@@ -1,0 +1,65 @@
+{
+  "matches": [
+    {"id": "11502231", "offset": 41.288296875, "timeskew": -0.00012457371, "frequencyskew": 0.0}
+  ],
+  "location": {"accuracy": 0.01},
+  "timestamp": 1765012345678,
+  "timezone": "Europe/Moscow",
+  "track": {
+    "layout": "5",
+    "type": "MUSIC",
+    "key": "549679",
+    "title": "Never Gonna Give You Up",
+    "subtitle": "Rick Astley",
+    "images": {
+      "background": "https://is1-ssl.mzstatic.com/image/thumb/Features/background/800x800cc.jpg",
+      "coverart": "https://is1-ssl.mzstatic.com/image/thumb/Music/cover/400x400cc.jpg",
+      "coverarthq": "https://is1-ssl.mzstatic.com/image/thumb/Music/cover/800x800cc.jpg",
+      "joecolor": "b:ffffffp:1a1a1as:3d3d3dt:484848q:646464"
+    },
+    "share": {
+      "subject": "Never Gonna Give You Up - Rick Astley",
+      "text": "Never Gonna Give You Up by Rick Astley",
+      "href": "https://www.shazam.com/track/549679/never-gonna-give-you-up"
+    },
+    "hub": {
+      "type": "APPLEMUSIC",
+      "image": "https://images.shazam.com/static/icons/hub/ios/v5/applemusic_{scalefactor}.png",
+      "actions": [
+        {"name": "apple", "type": "applemusicplay", "id": "1559523359"},
+        {"name": "apple", "type": "uri", "uri": "https://audio-ssl.itunes.apple.com/itunes-assets/preview.m4a"}
+      ],
+      "options": [
+        {
+          "caption": "OPEN",
+          "actions": [
+            {"name": "hub:applemusic:deeplink", "type": "applemusicopen", "uri": "https://music.apple.com/us/album/never-gonna-give-you-up/1559523357?i=1559523359&mttnagencyid=s2n&mttnsub2=5348615A&itscg=30201&app=music"}
+          ],
+          "type": "open"
+        }
+      ],
+      "explicit": false,
+      "displayname": "APPLE MUSIC"
+    },
+    "sections": [
+      {
+        "type": "SONG",
+        "metapages": [{"image": "https://is1-ssl.mzstatic.com/a.jpg", "caption": "Rick Astley"}],
+        "tabname": "Song",
+        "metadata": [
+          {"title": "Album", "text": "Whenever You Need Somebody"},
+          {"title": "Label", "text": "Sony Music UK"},
+          {"title": "Released", "text": "1987"}
+        ]
+      },
+      {"type": "LYRICS", "text": ["We're no strangers to love"], "footer": "Writer(s): Mike Stock"},
+      {"type": "ARTIST", "id": "12233", "name": "Rick Astley", "tabname": "Artist"}
+    ],
+    "url": "https://www.shazam.com/track/549679/never-gonna-give-you-up",
+    "artists": [{"id": "42", "adamid": "669771"}],
+    "isrc": "GBARL9300135",
+    "genres": {"primary": "Pop"},
+    "urlparams": {"{tracktitle}": "Never+Gonna+Give+You+Up", "{trackartist}": "Rick+Astley"}
+  },
+  "tagid": "8E1B1C7C-7A55-4C4B-9C1D-2B4A5D6E7F80"
+}

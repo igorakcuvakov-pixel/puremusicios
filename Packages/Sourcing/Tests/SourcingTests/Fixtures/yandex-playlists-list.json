@@ -1,0 +1,4 @@
+{"invocationInfo":{"hostname":"fixture","req-id":"plastinka-09","exec-duration-millis":4},"result":[
+{"owner":{"uid":1001,"login":"plastinka.test"},"uid":1001,"kind":3,"title":"Мне нравится","trackCount":3,"revision":42},
+{"owner":{"uid":1001,"login":"plastinka.test"},"uid":1001,"kind":1003,"title":"Дорога","trackCount":2,"revision":5}
+]}

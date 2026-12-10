@@ -1,0 +1,57 @@
+{
+ "id": 199428706,
+ "kind": "track",
+ "title": "One More Time",
+ "user": {
+  "username": "Daft Punk",
+  "avatar_url": "https://i1.sndcdn.com/avatars-000139637419-zpe8sj-large.jpg",
+  "permalink": "daft-punk-id"
+ },
+ "publisher_metadata": null,
+ "duration": 322606,
+ "full_duration": 322616,
+ "policy": "ALLOW",
+ "streamable": true,
+ "artwork_url": null,
+ "permalink_url": "https://soundcloud.com/daft-punk-id/daft-punk-one-more-time",
+ "track_authorization": "FIXTURE.track-authorization.jwt",
+ "media": {
+  "transcodings": [
+   {
+    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/0000aaaa-0000-0000-0000-000000000001/stream/hls",
+    "preset": "opus_0_0",
+    "duration": 322606,
+    "snipped": false,
+    "format": {
+     "protocol": "hls",
+     "mime_type": "audio/ogg; codecs=\"opus\""
+    },
+    "quality": "sq"
+   },
+   {
+    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/0000aaaa-0000-0000-0000-000000000001/stream/hls",
+    "preset": "mp3_1_0",
+    "duration": 322606,
+    "snipped": false,
+    "format": {
+     "protocol": "hls",
+     "mime_type": "audio/mpeg"
+    },
+    "quality": "sq"
+   },
+   {
+    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:199428706/0000aaaa-0000-0000-0000-000000000001/stream/progressive",
+    "preset": "mp3_1_0",
+    "duration": 322606,
+    "snipped": false,
+    "format": {
+     "protocol": "progressive",
+     "mime_type": "audio/mpeg"
+    },
+    "quality": "sq"
+   }
+  ]
+ },
+ "monetization_model": "NOT_APPLICABLE",
+ "genre": "DaftPunk"
+}

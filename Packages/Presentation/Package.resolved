@@ -1,0 +1,24 @@
+{
+  "originHash" : "abbb7d29be6357a4d107312cce926636963ed71f8fb43bc8171c0b82168b06fc",
+  "pins" : [
+    {
+      "identity" : "grdb.swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/groue/GRDB.swift.git",
+      "state" : {
+        "revision" : "ba709ef3c4976c5bde0eea7e997d6a7e31ac1c8d",
+        "version" : "7.12.1"
+      }
+    },
+    {
+      "identity" : "youtubekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/alexeichhorn/YouTubeKit",
+      "state" : {
+        "revision" : "7e06ef7aa5bf3498491dd2318cb3b2fb829d87d8",
+        "version" : "0.4.11"
+      }
+    }
+  ],
+  "version" : 3
+}

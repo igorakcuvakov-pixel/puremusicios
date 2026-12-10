@@ -1,0 +1,10 @@
+{
+ "responseContext": {
+  "visitorData": "CgtBR0VHQVRFKOLA0tgG"
+ },
+ "playabilityStatus": {
+  "status": "LOGIN_REQUIRED",
+  "reason": "Это видео может быть неприемлемым для некоторых пользователей. Войдите в аккаунт, чтобы подтвердить свой возраст.",
+  "messages": ["Подтвердите свой возраст"]
+ }
+}

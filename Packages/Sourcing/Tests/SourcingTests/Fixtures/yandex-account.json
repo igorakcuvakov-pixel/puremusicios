@@ -1,0 +1,1 @@
+{"invocationInfo":{"hostname":"fixture","req-id":"plastinka-09","exec-duration-millis":3},"result":{"account":{"now":"2026-12-06T10:00:00+00:00","uid":1001,"login":"plastinka.test","displayName":"plastinka.test","serviceAvailable":true},"permissions":{"values":["landing-play"]},"subscription":{"canStartTrial":false}}}

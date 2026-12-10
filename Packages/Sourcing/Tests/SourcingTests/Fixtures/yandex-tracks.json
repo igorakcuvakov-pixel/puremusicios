@@ -1,0 +1,6 @@
+{"invocationInfo":{"hostname":"fixture","req-id":"plastinka-09","exec-duration-millis":9},"result":[
+{"id":"33311009","realId":"33311009","title":"Кукушка","durationMs":400000,"available":true,"coverUri":"avatars.yandex.net/get-music-content/41288/kukushka.a.4180812-1/%%","artists":[{"id":2006,"name":"Кино"}],"albums":[{"id":4180812,"title":"Чёрный альбом","year":1990,"coverUri":"avatars.yandex.net/get-music-content/41288/kukushka.a.4180812-1/%%"}]},
+{"id":"51385674","title":"Airbag","version":"Remastered","durationMs":287000,"coverUri":"avatars.yandex.net/get-music-content/98892/okc.a.7019257-1/%%","artists":[{"id":36800,"name":"Radiohead"}],"albums":[{"id":7019257,"title":"OK Computer OKNOTOK 1997 2017","year":2017}]},
+{"id":"777","title":"Нас не догонят","durationMs":268000,"artists":[{"id":11,"name":"t.A.T.u."}],"albums":[{"id":88,"title":"200 по встречной","year":2001,"coverUri":"avatars.yandex.net/get-music-content/2000/tatu.a.88-1/%%"}]},
+{"id":"12345","title":"Пачка сигарет","durationMs":268000,"artists":[{"id":2006,"name":"Кино"}],"albums":[{"id":555,"title":"Звезда по имени Солнце","year":1989}]}
+]}

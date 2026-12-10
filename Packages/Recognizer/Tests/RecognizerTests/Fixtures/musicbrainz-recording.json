@@ -1,0 +1,80 @@
+{
+ "count": 2,
+ "offset": 0,
+ "recordings": [
+  {
+   "id": "d012e956-e5ca-4f31-84b2-9ed7d15436fb",
+   "score": 100,
+   "title": "Звезда по имени Солнце",
+   "length": 226000,
+   "artist-credit": [
+    {
+     "name": "Кино"
+    }
+   ],
+   "first-release-date": "1989",
+   "releases": [
+    {
+     "id": "e84ca7f8-53bb-45bb-b0d5-948d2c9f5dfb",
+     "title": "Полное собрание сочинений, mp3 коллекция в XI томах",
+     "status": null,
+     "date": "2008",
+     "release-group": {
+      "id": "03deea60-202d-4c87-b6e2-99d49ecff4b6",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "id": "8ef4c07d-f8fc-4e5f-9956-e3c8018a0612",
+     "title": "Звезда по имени Солнце",
+     "status": "Official",
+     "date": "2020-03-11",
+     "release-group": {
+      "id": "dc09a068-cac5-3b2e-8ca3-cb6b230237cb",
+      "primary-type": "Album"
+     }
+    },
+    {
+     "id": "a696bc32-d410-4f4f-bd5c-74f3536025f8",
+     "title": "Звезда по имени Солнце",
+     "status": "Official",
+     "date": "1989",
+     "release-group": {
+      "id": "dc09a068-cac5-3b2e-8ca3-cb6b230237cb",
+      "primary-type": "Album"
+     }
+    }
+   ]
+  },
+  {
+   "id": "6e025def-a364-43b2-b500-b8cae65b009d",
+   "score": 100,
+   "title": "Звезда по имени Солнце",
+   "length": 203973,
+   "artist-credit": [
+    {
+     "name": "Кино"
+    }
+   ],
+   "first-release-date": "2018-04-24",
+   "releases": [
+    {
+     "id": "44439942-7ef4-4a99-b546-5674475d37d8",
+     "title": "Легенда",
+     "status": "Official",
+     "date": "2018-04-24",
+     "release-group": {
+      "id": "89ace69f-7856-43ec-8b59-4e6933047a57",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
