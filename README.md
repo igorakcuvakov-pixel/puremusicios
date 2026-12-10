@@ -4,6 +4,16 @@ A personal, no-bullshit, sideloaded iOS music player built from scratch in Swift
 
 > **Sideload-only project.** Built for personal use with a free Personal Team (7-day re-signing via Xcode or [SideStore](docs/guides/2026-12-07-sidestore.md)). Not intended for the App Store.
 
+## Screenshots
+
+| Library («Моё») | Now Playing | Liked Tracks |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/01-mine.png" width="240" alt="Library root screen" /> | <img src="docs/screenshots/02-now-playing.png" width="240" alt="Now Playing screen" /> | <img src="docs/screenshots/03-liked.png" width="240" alt="Liked tracks screen" /> |
+
+| Home & Wave | Equalizer (AutoEQ + Taste) | Settings |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/05-home.png" width="240" alt="Home screen with My Wave and Daily Playlist" /> | <img src="docs/screenshots/04-equalizer.png" width="240" alt="Equalizer with AutoEQ and taste curve" /> | <img src="docs/screenshots/06-settings.png" width="240" alt="Settings screen" /> |
+
 ## Highlights
 
 - **Custom Gapless `AVAudioEngine` + C Real-Time DSP (`Player`, `Equalizer`)**
