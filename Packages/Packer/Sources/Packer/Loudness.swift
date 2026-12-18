@@ -2,7 +2,7 @@ import AVFoundation
 import Core
 
 /// Интегральная громкость по ITU-R BS.1770-4 / EBU R128 для 48 кГц плюс пик по сэмплам.
-/// Моно считается как dual-mono (вес ×2): слушаем в оба уха.
+/// Моно считается как dual-mono (вес ×2): слушаем в оба у
 public final class LoudnessMeter {
     struct Biquad {
         let b0, b1, b2, a1, a2: Double
@@ -76,7 +76,10 @@ public final class LoudnessMeter {
     /// Интегральная громкость, LUFS: абсолютный гейт −70 LUFS, затем относительный −10 LU.
     public var integratedLUFS: Double? {
         guard steps.count >= 4 else { return nil }
-        let blocks = (3..<steps.count).map { (steps[$0 - 3] + steps[$0 - 2] + steps[$0 - 1] + steps[$0]) / 4 }
+                let blocks: [Double] = (3..<steps.count).map { i in
+            let sum: Double = steps[i - 3] + steps[i - 2] + steps[i - 1] + steps[i]
+            return sum / 4.0
+        }
         func loudness(_ z: Double) -> Double { -0.691 + 10 * log10(z) }
         let aboveAbsolute = blocks.filter { $0 > 0 && loudness($0) > -70 }
         guard !aboveAbsolute.isEmpty else { return nil }
