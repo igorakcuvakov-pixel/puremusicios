@@ -1,0 +1,54 @@
+name: Build Unsigned IPA
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Download HTDemucs model
+        run: |
+          chmod +x scripts/fetch-htdemucs.sh
+          ./scripts/fetch-htdemucs.sh
+
+      - name: Configure dummy signing config
+        run: |
+          cp Config/Signing.local.xcconfig.example Config/Signing.local.xcconfig
+          # При необходимости подставь свой Bundle ID вместо дефолтного
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build unsigned app
+        run: |
+          xcodebuild \
+            -project Plastinka.xcodeproj \
+            -scheme Plastinka \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean build
+
+      - name: Package IPA
+        run: |
+          mkdir -p build/Payload
+          cp -r build/DerivedData/Build/Products/Release-iphoneos/*.app build/Payload/
+          cd build
+          zip -qry Plastinka-unsigned.ipa Payload
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Plastinka-unsigned
+          path: build/Plastinka-unsigned.ipa
